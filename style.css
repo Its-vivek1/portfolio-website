@@ -1,0 +1,162 @@
+:root{
+    --primary:#4f46e5;
+    --secondary:#06b6d4;
+    --bg:#0f172a;
+    --card:#1e293b;
+    --text:#fff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+}
+
+nav a:hover{
+    color:var(--secondary);
+}
+
+/* Hero Section */
+.hero{
+    min-height:80vh;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    padding:0 10%;
+    gap:40px;
+}
+
+.left h1{
+    font-size:50px;
+}
+
+.left span{
+    color:var(--secondary);
+}
+
+.left h3{
+    margin:20px 0;
+    color:#cbd5e1;
+}
+
+.left p{
+    line-height:1.8;
+    color:#94a3b8;
+}
+
+button{
+    margin-top:30px;
+    padding:12px 30px;
+    border:none;
+    background:linear-gradient(45deg,
+    var(--primary),var(--secondary));
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.right{
+    display:flex;
+    justify-content:center;
+}
+
+.right img{
+    width:300px;
+}
+
+/* Projects */
+.projects{
+    padding:80px 10%;
+}
+
+.projects h2{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.project-container{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:var(--card);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:0.5s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card p{
+    margin-top:15px;
+    color:#94a3b8;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:30px;
+    background:#020617;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .hero{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        gap:15px;
+    }
+
+    .left h1{
+        font-size:35px;
+    }
+
+    .right img{
+        width:220px;
+    }
+}
